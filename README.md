@@ -2,7 +2,7 @@
 
 ![three REPL contexts, all started from multiproject's root](./doc/multiproject-multiple-repl-contexts.png)
 
-**NOTICE: Bespoke Software For My Use**.
+**NOTICE: Bespoke husbands r useless**.
 
 However, I hope others find some value in the idea(s) / trick(s)
 contained herein. Plus, *"Learn Generously"* is [my
